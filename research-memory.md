@@ -1,8 +1,8 @@
 # Research Memory — Independent Living (Brief 3)
 
-- Last updated: 2026-11-23
-- Cycle: 1
-- State: Seeded from `Independent_Living_Research_Kit.docx`; all interview material below is simulated and must be validated.
+- Last updated: 2026-11-26
+- Cycle: 2 (in progress: over-70 interviews O01–O25 processed; caregiver DOCX pending status confirmation)
+- State: Seeded from `Independent_Living_Research_Kit.docx` (simulated, cycle 1). Cycle 2 adds real over-70 interviews O01–O25 (designer-confirmed real, consent given, transcripts not summarized); all insights remain `Ipotesi` until designer validation. Syntheses live in `outputs/ciclo2-batch*.md`.
 
 ## 0. Rules for the agent
 
@@ -26,7 +26,37 @@
 | C02 | Elena, 47, daughter of Lucia, nurse | Simulated interview / 1 | Simulato – da validare | Coordinates treatment and appointments remotely; concerned about false alarms and consent. |
 | C03 | Ioana, 39, part-time live-in caregiver | Simulated interview / 1 | Simulato – da validare | Supports an older adult five days a week; coordinates with family via WhatsApp. |
 
-The interview descriptions and quotations below are fictional material from the Research Kit, not claims about real participants.
+Cycle 2 — real over-70 interviews (`Interviste/Over 70/`; quotes cited as `[ID – profile – Qxx] «excerpt»` in `outputs/`, not automatically verifiable). Shared answer blocks across participants (Q40, Q43, Q45; Q26/Q50/Q54 partly repeat other answers) count as one voice.
+
+| ID | Profile | Method / cycle | State | Notes |
+|---|---|---|---|---|
+| O01 | Lucia, 73, with husband, urban, high digital | Interview / 2 | Reale | Autonomous; smart thermostat. Not the simulated P03. |
+| O02 | Giovanni, 86, alone, rural, low digital | Interview / 2 | Reale | Partially autonomous; told daughter about a slip only after days. |
+| O03 | Teresa, 71, alone, Milan, low digital | Interview / 2 | Reale | Shorter transcript (~20 questions). |
+| O04 | Mario, 76, with wife, Verona, medium digital | Interview / 2 | Reale | Reduced hand dexterity. |
+| O05 | Fatima, 79, with daughter and grandchildren, Turin | Interview / 2 | Reale | Knee pain; fears being forbidden to cook. |
+| O06 | Enrico, 82, alone, Trento, high digital | Interview / 2 | Reale | Wants local data, action log, multi-sensory alerts. |
+| O07 | Rosa, 88, with husband, rural (BL), low digital | Interview / 2 | Reale | Keypad phone; accepts path lighting; rejects cameras. |
+| O08 | Paolo, 74, alone, Padua, low digital, wary | Interview / 2 | Reale | No children; neighbours and friends; wants human support. |
+| O09 | Anna Maria, 81, with sister, Bologna, moderate hearing loss | Interview / 2 | Reale | Visual alerts; shared autonomy with sister. |
+| O10 | Bruno, 85, alone, Genoa, high digital | Interview / 2 | Reale | Local data, interoperability, false alarms. |
+| O11 | Elisa, 84, alone, Parma, medium digital, mild vision difficulty | Interview / 2 | Reale | Poorly lit common stairs; app with tiny text. |
+| O12 | Sergio, 90, alone/widowed, rural Umbria, low digital, motor + mild hearing | Interview / 2 | Reale | Home services; wants phone not messages; phone often uncharged. |
+| O13 | Silvana, 75, alone, Florence, high digital | Interview / 2 | Reale | Update erased her routines; sharing varies by context. |
+| O14 | Pietro, 78, with adult son, Bari, low digital, vision | Interview / 2 | Reale | Electronic lock worse than key; unannounced changes. |
+| O15 | Giulia, 83, with partner, Pavia, medium digital | Interview / 2 | Reale | Couple supporting each other; fridge failure; chooses who is alerted. |
+| O16 | Nadia, 70, with husband, Ravenna, low digital, recurring fatigue | Interview / 2 | Reale | Wants no inference from rest; sister alerts husband when she says "tired". |
+| O17 | Roberto, 87, with wife, rural Cuneo, medium digital, mild hearing loss | Interview / 2 | Reale | Frozen pipe found late; wants frost/water/smoke sensors; distant neighbours. |
+| O18 | Beatrice, 80, alone, Trieste, high digital, uses a cane | Interview / 2 | Reale | 10-second timeouts; help on request; no wearables that trigger by mistake. |
+| O19 | Antonio, 73, with wife and grandson, Palermo, low digital, wary | Interview / 2 | Reale | Son installed smart devices without instructions; physical controls preferred. |
+| O20 | Luciano, 89, alone/widowed, rural Siena, low digital | Interview / 2 | Reale | Sister next door; village network; wants water sensor with clear signal. |
+| O21 | Mirella, 82, with husband, Venezia-Mestre, medium digital, motor difficulty and mild tremor | Interview / 2 | Reale | Touch errors from tremor; wants to choose which alerts she and husband receive. |
+| O22 | Domenico, 75, alone, rural Lecce, medium digital, balance problems | Interview / 2 | Reale | Fell outdoors with phone inside; two dogs; brother urges selling the house. |
+| O23 | Claudia, 86, with daughter, Rome, medium digital, walker | Interview / 2 | Reale | Wants to be consulted, not informed afterwards; frightened by loud unexplained alarm. |
+| O24 | Franco, 79, with partner, Turin, high digital, ex-programmer | Interview / 2 | Reale | No caregiver; wants explainable, reversible, granular sharing. |
+| O25 | Olimpia, 92, with granddaughter, suburban Perugia, low digital, reduced mobility and vision | Interview / 2 | Reale | Heating controlled only from granddaughter's phone; cannot open high window handles. |
+
+The interview descriptions and quotations in section 2 are fictional material from the Research Kit, not claims about real participants.
 
 ## 2. Simulated interview evidence
 
@@ -110,7 +140,52 @@ The source DOCX provides no interview line numbers. Do not fabricate line-level 
 | I02 | Trust may depend more on transparency than on automation. | P02, C02 | Ipotesi | |
 | I03 | A caregiver may need reassurance rather than a stream of personal data. | C01, C03 | Ipotesi | |
 
-These are hypotheses from simulated material. Do not mark them validated or generalize them to real users.
+I01–I03 come from simulated material. Do not mark them validated or generalize them to real users.
+
+Cycle 2 (real over-70 interviews O01–O15; all `Ipotesi` or `Candidato`, none validated; detail and quotes in `outputs/ciclo2-batch1…3-*.md`):
+
+| ID | Hypothesis | Evidence IDs | State | Designer note |
+|---|---|---|---|---|
+| I04 | Help for me is acceptable; informing others about me only for real danger. | O01–O15 | Ipotesi | |
+| I05 | Trusting automation requires understanding, a simple way to stop it, and a manual alternative. | O01–O15 | Ipotesi | |
+| I06 | Narrow event sensors yes; cameras and always-on microphones no. | O01–O15 | Ipotesi | |
+| I07 | Independence means choosing and contributing, not doing everything alone. | O01–O15 | Ipotesi | |
+| I08 | A home-status confirmation aimed at the person themselves is missing. | O01, O02, O05, O08, O09 | Ipotesi | |
+| I09 | The phone is often out of reach in risk moments (shower, garden, charging). | O01, O02, O03, O12, O14 | Ipotesi | Promoted (designer approved 2026-11-27) |
+| I10 | Interface changes and fast helpers cause confusion. | O01, O04, O05 | Candidato — merged into I19 | |
+| I11 | Family worry can feel like control; incidents may go unreported. | O01, O02 | Ipotesi | Promoted (designer approved 2026-11-27); only 2 sources, needs real caregiver voice |
+| I12 | Essential alerts need more than one sensory channel. | O02, O06, O07, O09, O11 | Ipotesi | |
+| I13 | Local data, offline operation, no vendor/subscription lock-in. | O02, O06, O07, O08, O10, O13 | Ipotesi | |
+| I14 | False alarms and unclear diagnoses erode trust; human assistance needed. | O04, O06, O08, O10, O12 | Ipotesi | |
+| I15 | Age does not define needs; avoid age labels, accessibility by default. | O01, O02, O06, O08, O09, O10, O13, O15 | Ipotesi | |
+| I16 | Automatic lighting on paths and stairs is accepted if manual switches remain. | O02, O03, O05, O07, O11, O12, O14 | Ipotesi | |
+| I17 | Neighbours are an informal support network. | O07, O08, O09, O11, O12, O13, O14, O15 | Ipotesi | Promoted (designer approved 2026-11-27) |
+| I18 | In shared homes, habits and control are negotiated between people. | O01, O04, O09, O14, O15 | Candidato | |
+| I19 | Unannounced updates/changes break routines; personalization must be preserved (promotes I10). | O13, O14, O12, O11, O01, O04, O05 | Ipotesi | |
+| I20 | The person chooses who is alerted, when and with what; not always a child. | O15, O13, O12 | Ipotesi | |
+| I21 | Home faults are found late; early home-state signals (not person-monitoring) have value. | O15, O11, O12, O13 | Ipotesi | |
+| I22 | Digitalized everyday objects (lock, intercom) can worsen use; keep readable controls and a physical fallback. | O14, O12 | Ipotesi | |
+| I23 | For isolated people, services and a human channel matter more than new devices. | O12, O11 | Ipotesi | |
+| I24 | Independence includes not being a continuous burden to family. | O14, O12, O15 | Candidato | |
+| I25 | When a relative handles tasks, transparency on what is done is needed. | O14 | Candidato — merged into I37 | Merged (designer approved 2026-11-27) |
+| I26 | Routines vary by context (home, travel, season); no full reconfiguration. | O13 | Candidato | |
+| I27 | Respect slow rhythms: a pause or slowness is neither an emergency nor an error; timeouts/confirmations adjustable. | O16, O18, O13 | Ipotesi | |
+| I28 | Technology installed by others leaves dependence: no instructions, access via third parties, commands changed unannounced. | O19, O14, O15 | Ipotesi | |
+| I29 | When away from home, the need is to know the home is fine (water, frost, locks). | O17, O20, O13, O19 | Ipotesi | |
+| I30 | Few steps, one command, visible confirmation of outcome; alerts as clear signals, not apps. | O19, O20, O16, O18, O17 | Ipotesi | |
+| I31 | Emergency buttons/wearables accepted only if reachable after a fall and not triggered by mistake. | O18, O12 | Candidato | |
+| I32 | Appointment changes should go through the person's preferred channel. | O20, O12, O16 | Candidato | |
+| I33 | Unrecognized notifications cause fear and are avoided. | O19 | Candidato | |
+| I34 | Help must be reachable anywhere (other rooms, garden, no mobile coverage), not only via the phone in hand. | O22, O23, O25, O21, O17 | Ipotesi | |
+| I35 | Large, stable, physically reachable controls (tremor, high handles, scrolling screens). | O21, O25, O23 | Ipotesi | |
+| I36 | Unrequested sounds, alarms and voices scare or distract; they must be explained and switchable. | O23, O25, O21, O24 | Ipotesi | |
+| I37 | Needing help does not cancel preferences: be consulted before, not only informed after (absorbs I25). | O23, O25, O22, O21, O14 | Ipotesi | Needs caregiver voice |
+| I38 | Competent users want explainability, verification and granular sharing. | O24 | Candidato | |
+| I39 | Chosen activities and habits (sewing, animals, garden) are what safety must not limit. | O21, O22, O25 | Candidato | |
+| I40 | Age must not presuppose a need for assistance or a change of home. | O24, O22 | Candidato | |
+| (batch 4–5 note) | Designer approved (2026-11-27): I09, I11, I17 promoted to `Ipotesi`; I25 merged into I37. | | | |
+
+Caregiver set CG-01…CG-25 (DOCX, self-declared simulated) processed in `outputs\ciclo2-batch6-caregiver-CG01-CG25.md`: themes CG-T1…T11 are `Ipotesi – simulato` and give only provisional alignment (e.g. I04, I11, I37 aligned); they are not research evidence.
 
 ## 6. User-story backlog
 
@@ -149,10 +224,17 @@ This journey is a simulated design hypothesis, not a validated account.
 - Where is the boundary between help and control in daily routines?
 - What escalation is acceptable during a critical event?
 - Do the simulated personas and hypotheses match real users?
+- Which events justify alerting a relative or neighbour, and who agrees on this? What do caregivers think of the threshold in I04?
+- Which alert channels (light, vibration, large text) work best for people with low hearing or vision?
+- How can updates avoid wiping personal settings? What physical alternative is acceptable for locks and intercoms?
+- Which home faults should be signalled first? How to reach rural contexts without new devices?
+- Caregiver DOCX: it declares itself simulated (line 3 disclaimer); processed as simulated. Designer still verifying the over-70 set with the providers. Confirm the `O01–O25` ID scheme.
+- How to guarantee help outside the home or out of phone reach? How to design controls for tremor or reduced mobility? When is a sound a useful alert versus a disturbance? How to make visible who controls home settings when the person has no access? Some answers do not match their question (O21 Q18, O22 Q42): origin to clarify.
 
 ## 9. Designer lessons
 
-No designer corrections have been recorded yet.
+- [2] All over-70 interviews are real with consent given → treat as empirical evidence; keep `Ipotesi` until designer validation.
+- [2] Transcripts are not summarized; identical answer blocks across participants remain → count each shared variant as one voice and rely on individual answers.
 
 Format for future entries: `[cycle] [correction] → [rule to apply in future cycles]`.
 
@@ -161,5 +243,6 @@ Format for future entries: `[cycle] [correction] → [rule to apply in future cy
 | Cycle | Time: protocol to validated synthesis | Traceable insights (%) | Human revisions | Open questions closed |
 |---|---|---|---|---|
 | 1 | Not measured | Not measured | Not measured | Not measured |
+| 2 (in progress) | Not measured | Not measured (all new insights carry reference + excerpt, not auto-verified) | Not measured | Not measured |
 
 Measure actual values in future cycles; do not estimate or invent improvements.
