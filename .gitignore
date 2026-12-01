@@ -33,3 +33,6 @@ venv/
 
 # Interviews (raw material, kept out of version control)
 Interviste/
+
+# Private local notes (kept off the repo on purpose)
+secret-workflow.md
