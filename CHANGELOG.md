@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.2.0 — 2026-11-24
+
+- **Cosa:** aggiunto `challenge-benchmark.md` (regole del contest, 5 fasi, deliverable, criteri, case study GUESS, BeRebel, Kiko) e sezione "Challenge e benchmark" nell'agente; l'agente legge il nuovo file, rispetta il divieto di dati reali in strumenti di terzi e confronta le metriche con la baseline prima/dopo.
+- **Perché:** allineare l'agente ai criteri di valutazione (impatto misurato, spendibilità, capacità critica) e al livello di riferimento dei case study.
+- **Problema osservato:** l'agente non conosceva il contesto del contest né il livello di riferimento.
+- **Evidenza dal test:** da compilare dal designer.
+
 ## v0.1.0 — 2026-11-23
 
 - **Cosa:** introdotti versione e data dell'agente, registro delle metriche e baseline manuale.
