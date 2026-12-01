@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+Icon?
+.AppleDouble
+.LSOverride
+
+# Windows / other OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python (tools/check_citations.py)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Tooling
+.freebuff/
+
+# Interviews (raw material, kept out of version control)
+Interviste/
