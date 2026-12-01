@@ -4,7 +4,7 @@ Archivio delle evidenze con riferimenti a intervista e domanda di origine. Gener
 
 **Stato:** corpus Over 70 (O01–O25) trattato come reale in attesa di verifica dei fornitori, con riserve in `transcripts_issues.md`. Il corpus caregiver (CG-01–25) è **dichiarato simulato** dal documento stesso: non è evidenza di ricerca.
 
-Colonna *Qualità*: `blocco condiviso` = risposta identica in più persone (conta come una voce); `parzialmente duplicato` = Q26/Q50/Q54, non indipendente.
+Colonna *Qualità* (rivista con `transcript-repairs/`, 2026-12-01): `blocco condiviso` = risposta identica in più persone (una voce); `= Q48`/`= Q04+Q48+Q50` = copia di un’altra risposta; `continua da Q23`/`continua Q17` = risposta non autonoma; `non una situazione`, `non un episodio`, `privacy/dispositivi` = la risposta non risponde alla domanda posta (resta utilizzabile sotto un’altra etichetta); `protocollo P1` = O01/O02, protocollo più lungo e risposte uniche. Le citazioni restano testuali: sono cambiate solo le etichette.
 
 Totale citazioni uniche: 296. Insight/aree: 37.
 
@@ -18,16 +18,16 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | O03 – Teresa, 71 – Q45 | «Non per il semplice fatto di cambiare orario o abitudine.» | blocco condiviso (1 voce) | ciclo2-batch1-O01-O05.md |
 | O06 – Enrico, 82 – Q45 | «vorrei essere io a scegliere se e quando avvisare qualcuno» | blocco condiviso (1 voce) | ciclo2-batch2-O06-O10.md |
 | O07 – Rosa, 88 – Q23 | «non mi piacerebbe che pensassero di sapere tutto di noi da una macchina» |  | ciclo2-batch2-O06-O10.md |
-| O08 – Paolo, 74 – Q26 | «non servono aggiornamenti automatici» | parzialmente duplicato | ciclo2-batch2-O06-O10.md |
+| O08 – Paolo, 74 – Q26 | «non servono aggiornamenti automatici» | continua da Q23: non autonoma [NON RISPOSTA a Q26] | ciclo2-batch2-O06-O10.md |
 | O10 – Bruno, 85 – Q23 | «Non ha accesso ai miei dispositivi, per scelta.» |  | ciclo2-batch2-O06-O10.md |
-| O12 – Sergio, 90 – Q42 | «Se c’è un vero pericolo, informino chi può aiutarmi.» |  | ciclo2-batch3-O11-O15.md |
-| O14 – Pietro, 78 – Q42 | «Un allarme per un incendio va bene» |  | ciclo2-batch3-O11-O15.md |
+| O12 – Sergio, 90 – Q42 | «Se c’è un vero pericolo, informino chi può aiutarmi.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch3-O11-O15.md |
+| O14 – Pietro, 78 – Q42 | «Un allarme per un incendio va bene» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch3-O11-O15.md |
 | O13 – Silvana, 75 – Q20 | «non desidero che avvisino automaticamente i familiari» |  | ciclo2-batch3-O11-O15.md |
 | O16 – Nadia, 70 – Q48 | «senza trasformare ogni variazione in una segnalazione» |  | ciclo2-batch4-O16-O20.md |
-| O16 – Nadia, 70 – Q42 | «Non voglio che il mio ritmo giornaliero sia visibile ai familiari.» |  | ciclo2-batch4-O16-O20.md |
-| O18 – Beatrice, 80 – Q42 | «non a condividere un diario dei movimenti» |  | ciclo2-batch4-O16-O20.md |
+| O16 – Nadia, 70 – Q42 | «Non voglio che il mio ritmo giornaliero sia visibile ai familiari.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch4-O16-O20.md |
+| O18 – Beatrice, 80 – Q42 | «non a condividere un diario dei movimenti» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch4-O16-O20.md |
 | O21 – Mirella, 82 – Q23 | «Non voglio che ogni difficoltà pratica diventi un rapporto da mandare alla famiglia.» |  | ciclo2-batch5-O21-O25.md |
-| O22 – Domenico, 75 – Q18 | «Non voglio per questo stare chiuso in casa tutto il giorno.» |  | ciclo2-batch5-O21-O25.md |
+| O22 – Domenico, 75 – Q18 | «Non voglio per questo stare chiuso in casa tutto il giorno.» | non un episodio domestico: non citare come incidente | ciclo2-batch5-O21-O25.md |
 
 ## I05
 
@@ -35,7 +35,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 |---|---|---|---|
 | O01 – Lucia, 73 – Q40 | «Dovrei capire cosa fa. E soprattutto poterlo fermare.» | blocco condiviso (1 voce) | ciclo2-batch1-O01-O05.md |
 | O02 – Giovanni, 86 – Q40 | «Che funzioni sempre.» | blocco condiviso (1 voce) | ciclo2-batch1-O01-O05.md |
-| O02 – Giovanni, 86 – Q42 | «Non voglio che la casa diventi una cosa che funziona da sola» |  | ciclo2-batch1-O01-O05.md |
+| O02 – Giovanni, 86 – Q42 | «Non voglio che la casa diventi una cosa che funziona da sola» | definizione di controllo (protocollo P1) | ciclo2-batch1-O01-O05.md |
 | O03 – Teresa, 71 – Q39 | «desidero un interruttore normale» |  | ciclo2-batch1-O01-O05.md |
 | O04 – Mario, 76 – Q39 | «Preferisco però pochi comandi riconoscibili e la possibilità di intervenire manualmente.» |  | ciclo2-batch1-O01-O05.md |
 | O06 – Enrico, 82 – Q40 | «poter verificare le azioni, cambiare le impostazioni e tornare sempre al comando manuale» | blocco condiviso (1 voce) | ciclo2-batch2-O06-O10.md |
@@ -56,19 +56,19 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | O02 – Giovanni, 86 – Q43 | «Una telecamera in soggiorno, invece, non la vorrei.» | blocco condiviso (1 voce) | ciclo2-batch1-O01-O05.md |
 | O03 – Teresa, 71 – Q43 | «Preferirei dispositivi che rilevino soltanto un problema preciso.» | blocco condiviso (1 voce) | ciclo2-batch1-O01-O05.md |
 | O01 – Lucia, 73 – Q43 | «Se servono per capire se c’è una perdita d’acqua, benissimo.» | blocco condiviso (1 voce) | ciclo2-batch1-O01-O05.md |
-| O04 – Mario, 76 – Q42 | «Un sistema che avverte se c’è fumo è utile.» |  | ciclo2-batch1-O01-O05.md |
-| O07 – Rosa, 88 – Q42 | «Non voglio telecamere e non voglio voci in casa quando non le chiedo.» |  | ciclo2-batch2-O06-O10.md |
-| O09 – Anna Maria, 81 – Q42 | «Non vorrei microfoni sempre attivi.» |  | ciclo2-batch2-O06-O10.md |
-| O06 – Enrico, 82 – Q42 | «Accetterei sensori di sicurezza con dati conservati in casa.» |  | ciclo2-batch2-O06-O10.md |
+| O04 – Mario, 76 – Q42 | «Un sistema che avverte se c’è fumo è utile.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch1-O01-O05.md |
+| O07 – Rosa, 88 – Q42 | «Non voglio telecamere e non voglio voci in casa quando non le chiedo.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch2-O06-O10.md |
+| O09 – Anna Maria, 81 – Q42 | «Non vorrei microfoni sempre attivi.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch2-O06-O10.md |
+| O06 – Enrico, 82 – Q42 | «Accetterei sensori di sicurezza con dati conservati in casa.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch2-O06-O10.md |
 | O08 – Paolo, 74 – Q39 | «Se il sensore mi avverte di un tubo rotto, è interessante.» |  | ciclo2-batch2-O06-O10.md |
-| O11 – Elisa, 84 – Q42 | «Non voglio una telecamera.» |  | ciclo2-batch3-O11-O15.md |
-| O14 – Pietro, 78 – Q42 | «non voglio una telecamera in garage mentre lavoro» |  | ciclo2-batch3-O11-O15.md |
+| O11 – Elisa, 84 – Q42 | «Non voglio una telecamera.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch3-O11-O15.md |
+| O14 – Pietro, 78 – Q42 | «non voglio una telecamera in garage mentre lavoro» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch3-O11-O15.md |
 | O12 – Sergio, 90 – Q43 | «Non vorrei un resoconto continuo della mia giornata.» | blocco condiviso (1 voce) | ciclo2-batch3-O11-O15.md |
 | O17 – Roberto, 87 – Q39 | «Preferisco sensori mirati a un assistente che interpreta tutta la nostra vita.» |  | ciclo2-batch4-O16-O20.md |
-| O17 – Roberto, 87 – Q42 | «Non mi piacciono microfoni accesi sempre.» |  | ciclo2-batch4-O16-O20.md |
-| O20 – Luciano, 89 – Q42 | «Non metterei telecamere in casa.» |  | ciclo2-batch4-O16-O20.md |
-| O19 – Antonio, 73 – Q42 | «Un sistema che segnala una fuga di gas è una cosa buona.» |  | ciclo2-batch4-O16-O20.md |
-| O25 – Olimpia, 92 – Q42 | «Non desidero telecamere in camera.» |  | ciclo2-batch5-O21-O25.md |
+| O17 – Roberto, 87 – Q42 | «Non mi piacciono microfoni accesi sempre.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch4-O16-O20.md |
+| O20 – Luciano, 89 – Q42 | «Non metterei telecamere in casa.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch4-O16-O20.md |
+| O19 – Antonio, 73 – Q42 | «Un sistema che segnala una fuga di gas è una cosa buona.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch4-O16-O20.md |
+| O25 – Olimpia, 92 – Q42 | «Non desidero telecamere in camera.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch5-O21-O25.md |
 | O21 – Mirella, 82 – Q43 | «Non vorrei un resoconto continuo della mia giornata.» | blocco condiviso (1 voce) | ciclo2-batch5-O21-O25.md |
 
 ## I07
@@ -82,7 +82,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | O01 – Lucia, 73 – Q15 | «se lo fa sempre lei, io poi non imparo più» |  | ciclo2-batch1-O01-O05.md |
 | O06 – Enrico, 82 – Q04 | «poter pianificare la mia giornata, anche sbagliando» |  | ciclo2-batch2-O06-O10.md |
 | O07 – Rosa, 88 – Q04 | «Non voglio che la giornata venga organizzata dagli altri.» |  | ciclo2-batch2-O06-O10.md |
-| O04 – Mario, 76 – Q50 | «Non cerco una casa che faccia tutto al mio posto.» | parzialmente duplicato | ciclo2-batch2-O06-O10.md |
+| O04 – Mario, 76 – Q50 | «Non cerco una casa che faccia tutto al mio posto.» | non una situazione: requisito, non scenario | ciclo2-batch2-O06-O10.md |
 | O07 – Rosa, 88 – Q48 | «senza costringerci a lasciarla» |  | ciclo2-batch2-O06-O10.md |
 | O02 – Giovanni, 86 – Q06 | «Andare via non mi piacerebbe.» |  | ciclo2-batch2-O06-O10.md |
 | O11 – Elisa, 84 – Q04 | «conservare i miei interessi» |  | ciclo2-batch3-O11-O15.md |
@@ -104,7 +104,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | O02 – Giovanni, 86 – Q09 | «Sapere che cosa era successo.» |  | ciclo2-batch1-O01-O05.md |
 | O02 – Giovanni, 86 – Q22 | «Se ho lasciato acceso il gas o se la porta è rimasta aperta, sì.» |  | ciclo2-batch1-O01-O05.md |
 | O05 – Fatima, 79 – Q39 | «un avviso quando dimentichiamo il forno» |  | ciclo2-batch1-O01-O05.md |
-| O01 – Lucia, 73 – Q50 | «avere una conferma, senza dover aprire dieci applicazioni» | parzialmente duplicato | ciclo2-batch1-O01-O05.md |
+| O01 – Lucia, 73 – Q50 | «avere una conferma, senza dover aprire dieci applicazioni» | protocollo P1: risposta autonoma | ciclo2-batch1-O01-O05.md |
 | O09 – Anna Maria, 81 – Q39 | «avviso luminoso per il campanello e per il forno» |  | ciclo2-batch2-O06-O10.md |
 
 ## I09
@@ -131,8 +131,8 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | Riferimento | Estratto | Qualità | Fonte |
 |---|---|---|---|
 | O01 – Lucia, 73 – Q27 | «non posso essere sempre reperibile» |  | ciclo2-batch1-O01-O05.md |
-| O02 – Giovanni, 86 – Q26 | «A me fa piacere.» | parzialmente duplicato | ciclo2-batch1-O01-O05.md |
-| O02 – Giovanni, 86 – Q18 | «Non volevo che si preoccupasse troppo.» |  | ciclo2-batch1-O01-O05.md |
+| O02 – Giovanni, 86 – Q26 | «A me fa piacere.» | protocollo P1: risposta autonoma | ciclo2-batch1-O01-O05.md |
+| O02 – Giovanni, 86 – Q18 | «Non volevo che si preoccupasse troppo.» | protocollo P1: risposta autonoma | ciclo2-batch1-O01-O05.md |
 | O18 – Beatrice, 80 – Q23 | «aiutami quando te lo chiedo, non prima» |  | ciclo2-batch4-O16-O20.md |
 | O16 – Nadia, 70 – Q23 | «se rispondo “sono stanca” telefona subito a mio marito» |  | ciclo2-batch4-O16-O20.md |
 | O17 – Roberto, 87 – Q23 | «Non vogliamo dargli un lavoro in più con allarmi continui.» |  | ciclo2-batch4-O16-O20.md |
@@ -158,12 +158,12 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 |---|---|---|---|
 | O06 – Enrico, 82 – Q39 | «automazioni locali, funzionanti anche senza Internet, con un registro consultabile delle azioni» |  | ciclo2-batch2-O06-O10.md |
 | O06 – Enrico, 82 – Q32 | «Preferisco rinunciare a una funzione piuttosto che non sapere dove finiscono i dati.» |  | ciclo2-batch2-O06-O10.md |
-| O10 – Bruno, 85 – Q42 | «Preferisco che i dati restino locali.» |  | ciclo2-batch2-O06-O10.md |
-| O10 – Bruno, 85 – Q50 | «Una casa diventa fragile se dipende da un fornitore che sparisce.» | parzialmente duplicato | ciclo2-batch2-O06-O10.md |
+| O10 – Bruno, 85 – Q42 | «Preferisco che i dati restino locali.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch2-O06-O10.md |
+| O10 – Bruno, 85 – Q50 | «Una casa diventa fragile se dipende da un fornitore che sparisce.» | non una situazione: requisito, non scenario | ciclo2-batch2-O06-O10.md |
 | O08 – Paolo, 74 – Q39 | «dipendere da un abbonamento» |  | ciclo2-batch2-O06-O10.md |
 | O02 – Giovanni, 86 – Q40 | «se manca Internet o la corrente, cosa facciamo?» | blocco condiviso (1 voce) | ciclo2-batch2-O06-O10.md |
 | O07 – Rosa, 88 – Q09 | «non funzionava perché dipendeva dalla corrente» |  | ciclo2-batch2-O06-O10.md |
-| O13 – Silvana, 75 – Q42 | «Preferisco consentire l’accesso temporaneo a un servizio quando ne ho bisogno.» |  | ciclo2-batch3-O11-O15.md |
+| O13 – Silvana, 75 – Q42 | «Preferisco consentire l’accesso temporaneo a un servizio quando ne ho bisogno.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch3-O11-O15.md |
 | O19 – Antonio, 73 – Q09 | «Il cancello smart una volta non si apriva perché la rete era bloccata.» |  | ciclo2-batch4-O16-O20.md |
 | O24 – Franco, 79 – Q29 | «il mercato obbliga a usare cloud proprietari» |  | ciclo2-batch5-O21-O25.md |
 | O22 – Domenico, 75 – Q37 | «quando sono fuori non sempre c’è campo» |  | ciclo2-batch5-O21-O25.md |
@@ -173,11 +173,11 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | Riferimento | Estratto | Qualità | Fonte |
 |---|---|---|---|
 | O10 – Bruno, 85 – Q17 | «Sono più preoccupato per una falsa segnalazione che per la mancanza di tecnologia.» |  | ciclo2-batch2-O06-O10.md |
-| O10 – Bruno, 85 – Q18 | «Un sensore difettoso mi ha fatto suonare un allarme acqua per tutta la notte.» |  | ciclo2-batch2-O06-O10.md |
+| O10 – Bruno, 85 – Q18 | «Un sensore difettoso mi ha fatto suonare un allarme acqua per tutta la notte.» | continua Q17: citare in coppia Q17+Q18 | ciclo2-batch2-O06-O10.md |
 | O10 – Bruno, 85 – Q09 | «la diagnosi era poco chiara» |  | ciclo2-batch2-O06-O10.md |
 | O06 – Enrico, 82 – Q09 | «non era chiaro se spegnere tutto» |  | ciclo2-batch2-O06-O10.md |
 | O04 – Mario, 76 – Q09 | «Il tecnico mi ha detto che bastava un pulsante nascosto.» |  | ciclo2-batch2-O06-O10.md |
-| O08 – Paolo, 74 – Q50 | «Il problema è trovare qualcuno quando qualcosa si guasta.» | parzialmente duplicato | ciclo2-batch2-O06-O10.md |
+| O08 – Paolo, 74 – Q50 | «Il problema è trovare qualcuno quando qualcosa si guasta.» | situazione concreta | ciclo2-batch2-O06-O10.md |
 | O08 – Paolo, 74 – Q48 | «assistenza tecnica umana» |  | ciclo2-batch2-O06-O10.md |
 | O12 – Sergio, 90 – Q09 | «ho aspettato la visita dell’assistente» |  | ciclo2-batch3-O11-O15.md |
 | O24 – Franco, 79 – Q17 | «dopo un po’ smetti di prestare attenzione a tutto» |  | ciclo2-batch5-O21-O25.md |
@@ -205,7 +205,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | Riferimento | Estratto | Qualità | Fonte |
 |---|---|---|---|
 | O07 – Rosa, 88 – Q39 | «Accetterei luci che si accendono sul percorso verso il bagno.» |  | ciclo2-batch2-O06-O10.md |
-| O07 – Rosa, 88 – Q18 | «evito di trasportare oggetti pesanti quando non c’è luce» |  | ciclo2-batch2-O06-O10.md |
+| O07 – Rosa, 88 – Q18 | «evito di trasportare oggetti pesanti quando non c’è luce» | continua Q17: citare in coppia Q17+Q18 | ciclo2-batch2-O06-O10.md |
 | O07 – Rosa, 88 – Q09 | «non trovavo la torcia» |  | ciclo2-batch2-O06-O10.md |
 | O05 – Fatima, 79 – Q39 | «una luce automatica sulle scale» |  | ciclo2-batch2-O06-O10.md |
 | O03 – Teresa, 71 – Q39 | «Una luce che si accende quando rientro con le borse potrebbe aiutare.» |  | ciclo2-batch2-O06-O10.md |
@@ -213,8 +213,8 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | O11 – Elisa, 84 – Q17 | «Le scale comuni sono poco illuminate.» |  | ciclo2-batch3-O11-O15.md |
 | O12 – Sergio, 90 – Q17 | «mi sono alzato senza accendere la luce e ho urtato una sedia» |  | ciclo2-batch3-O11-O15.md |
 | O14 – Pietro, 78 – Q17 | «Mi preoccupano gli scalini quando torno al tramonto.» |  | ciclo2-batch3-O11-O15.md |
-| O23 – Claudia, 86 – Q18 | «una luce notturna, che mi fa sentire più tranquilla» |  | ciclo2-batch5-O21-O25.md |
-| O25 – Olimpia, 92 – Q18 | «La luce notturna mi aiuta.» |  | ciclo2-batch5-O21-O25.md |
+| O23 – Claudia, 86 – Q18 | «una luce notturna, che mi fa sentire più tranquilla» | continua Q17: citare in coppia Q17+Q18 | ciclo2-batch5-O21-O25.md |
+| O25 – Olimpia, 92 – Q18 | «La luce notturna mi aiuta.» | continua Q17: citare in coppia Q17+Q18 | ciclo2-batch5-O21-O25.md |
 | O23 – Claudia, 86 – Q17 | «Mi preoccupa il bagno quando il pavimento è bagnato.» |  | ciclo2-batch5-O21-O25.md |
 
 ## I17
@@ -224,7 +224,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | O08 – Paolo, 74 – Q09 | «Un vicino mi ha chiamato perché la luce del portico era spenta.» |  | ciclo2-batch2-O06-O10.md |
 | O09 – Anna Maria, 81 – Q09 | «una vicina è venuta a consegnarcelo» |  | ciclo2-batch2-O06-O10.md |
 | O07 – Rosa, 88 – Q20 | «chiamerei il vicino con il cellulare a tasti» |  | ciclo2-batch2-O06-O10.md |
-| O08 – Paolo, 74 – Q42 | «avvisa i vicini perché sono uscito più tardi» |  | ciclo2-batch2-O06-O10.md |
+| O08 – Paolo, 74 – Q42 | «avvisa i vicini perché sono uscito più tardi» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch2-O06-O10.md |
 | O11 – Elisa, 84 – Q20 | «Telefonerei al vicino o ai soccorsi.» |  | ciclo2-batch3-O11-O15.md |
 | O12 – Sergio, 90 – Q20 | «griderei a un vicino» |  | ciclo2-batch3-O11-O15.md |
 | O13 – Silvana, 75 – Q09 | «la telefonata di un vicino che l’aveva vista dal cortile» |  | ciclo2-batch3-O11-O15.md |
@@ -232,7 +232,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | O20 – Luciano, 89 – Q20 | «chiedo aiuto ai vicini, che conosco bene» |  | ciclo2-batch4-O16-O20.md |
 | O18 – Beatrice, 80 – Q09 | «Ho dovuto aspettare il vicino per alzarlo sul tavolo» |  | ciclo2-batch4-O16-O20.md |
 | O17 – Roberto, 87 – Q20 | «Chiamerei i soccorsi o un vicino.» |  | ciclo2-batch4-O16-O20.md |
-| O17 – Roberto, 87 – Q18 | «i vicini sono distanti» |  | ciclo2-batch4-O16-O20.md |
+| O17 – Roberto, 87 – Q18 | «i vicini sono distanti» | non un episodio domestico: non citare come incidente | ciclo2-batch4-O16-O20.md |
 
 ## I18
 
@@ -265,7 +265,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 |---|---|---|---|
 | O15 – Giulia, 83 – Q39 | «Vorremmo poter scegliere chi riceve che cosa» |  | ciclo2-batch3-O11-O15.md |
 | O15 – Giulia, 83 – Q39 | «non assegnare automaticamente tutto a un “caregiver”» |  | ciclo2-batch3-O11-O15.md |
-| O15 – Giulia, 83 – Q42 | «Non è detto che la persona da avvisare sia un figlio.» |  | ciclo2-batch3-O11-O15.md |
+| O15 – Giulia, 83 – Q42 | «Non è detto che la persona da avvisare sia un figlio.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch3-O11-O15.md |
 | O15 – Giulia, 83 – Q20 | «una ha una copia delle chiavi, per imprevisti» |  | ciclo2-batch3-O11-O15.md |
 | O13 – Silvana, 75 – Q23 | «A volte la condivido, altre volte no: dipende dal percorso.» |  | ciclo2-batch3-O11-O15.md |
 | O13 – Silvana, 75 – Q20 | «non desidero che avvisino automaticamente i familiari dopo ogni allenamento intenso» |  | ciclo2-batch3-O11-O15.md |
@@ -305,11 +305,11 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 
 | Riferimento | Estratto | Qualità | Fonte |
 |---|---|---|---|
-| O12 – Sergio, 90 – Q50 | «Non tutto si risolve mettendo un apparecchio in salotto.» | parzialmente duplicato | ciclo2-batch3-O11-O15.md |
+| O12 – Sergio, 90 – Q50 | «Non tutto si risolve mettendo un apparecchio in salotto.» | non una situazione: requisito, non scenario | ciclo2-batch3-O11-O15.md |
 | O12 – Sergio, 90 – Q48 | «Mi piacerebbe che i servizi continuassero ad arrivare fino qui.» |  | ciclo2-batch3-O11-O15.md |
 | O12 – Sergio, 90 – Q13 | «voglio che me lo dica al telefono, non via messaggio» |  | ciclo2-batch3-O11-O15.md |
 | O12 – Sergio, 90 – Q11 | «il pranzo lo porta un servizio» |  | ciclo2-batch3-O11-O15.md |
-| O11 – Elisa, 84 – Q50 | «Spesso le barriere stanno nei siti più che nelle persone.» | parzialmente duplicato | ciclo2-batch3-O11-O15.md |
+| O11 – Elisa, 84 – Q50 | «Spesso le barriere stanno nei siti più che nelle persone.» | non una situazione: requisito, non scenario | ciclo2-batch3-O11-O15.md |
 | O11 – Elisa, 84 – Q32 | «mi hanno trattata come se non sapessi usare nulla» |  | ciclo2-batch3-O11-O15.md |
 | O20 – Luciano, 89 – Q48 | «senza sostituire la rete del paese che già funziona bene» |  | ciclo2-batch4-O16-O20.md |
 
@@ -359,7 +359,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | O19 – Antonio, 73 – Q04 | «non dover chiedere una password al nipote per aprire il cancello di casa» |  | ciclo2-batch4-O16-O20.md |
 | O19 – Antonio, 73 – Q06 | «nessuno ci ha lasciato istruzioni chiare» |  | ciclo2-batch4-O16-O20.md |
 | O19 – Antonio, 73 – Q23 | «non voglio che cambi i comandi senza avvisare» |  | ciclo2-batch4-O16-O20.md |
-| O19 – Antonio, 73 – Q50 | «Una buona tecnologia dovrebbe restare utile anche senza mio nipote.» | parzialmente duplicato | ciclo2-batch4-O16-O20.md |
+| O19 – Antonio, 73 – Q50 | «Una buona tecnologia dovrebbe restare utile anche senza mio nipote.» | non una situazione: requisito, non scenario | ciclo2-batch4-O16-O20.md |
 | O19 – Antonio, 73 – Q48 | «oggetti robusti e riparabili» |  | ciclo2-batch4-O16-O20.md |
 | O25 – Olimpia, 92 – Q37 | «È soprattutto mia nipote che gestisce il riscaldamento dal telefono.» |  | ciclo2-batch5-O21-O25.md |
 | O25 – Olimpia, 92 – Q09 | «Ho aspettato che si alzasse per chiedere di aumentarlo.» |  | ciclo2-batch5-O21-O25.md |
@@ -370,8 +370,8 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | Riferimento | Estratto | Qualità | Fonte |
 |---|---|---|---|
 | O17 – Roberto, 87 – Q48 | «Voglio proteggere la casa quando siamo via» |  | ciclo2-batch4-O16-O20.md |
-| O17 – Roberto, 87 – Q18 | «quando succede un guasto mentre siamo fuori, perché i vicini sono distanti» |  | ciclo2-batch4-O16-O20.md |
-| O20 – Luciano, 89 – Q18 | «non poter sapere se ho chiuso bene l’acqua quando parto» |  | ciclo2-batch4-O16-O20.md |
+| O17 – Roberto, 87 – Q18 | «quando succede un guasto mentre siamo fuori, perché i vicini sono distanti» | non un episodio domestico: non citare come incidente | ciclo2-batch4-O16-O20.md |
+| O20 – Luciano, 89 – Q18 | «non poter sapere se ho chiuso bene l’acqua quando parto» | non un episodio domestico: non citare come incidente | ciclo2-batch4-O16-O20.md |
 | O20 – Luciano, 89 – Q09 | «è entrata acqua dal lavello mentre ero fuori» |  | ciclo2-batch4-O16-O20.md |
 | O19 – Antonio, 73 – Q17 | «Controllo la serratura e la porta del garage ogni sera.» |  | ciclo2-batch4-O16-O20.md |
 
@@ -394,7 +394,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | O18 – Beatrice, 80 – Q20 | «se cado potrei non raggiungerlo» |  | ciclo2-batch4-O16-O20.md |
 | O18 – Beatrice, 80 – Q20 | «non voglio indossare qualcosa che suoni facilmente per errore» |  | ciclo2-batch4-O16-O20.md |
 | O22 – Domenico, 75 – Q20 | «Ho pensato a un pulsante da portare addosso.» |  | ciclo2-batch5-O21-O25.md |
-| O22 – Domenico, 75 – Q42 | «Un avviso in caso di caduta grave potrebbe aiutare.» |  | ciclo2-batch5-O21-O25.md |
+| O22 – Domenico, 75 – Q42 | «Un avviso in caso di caduta grave potrebbe aiutare.» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch5-O21-O25.md |
 | O25 – Olimpia, 92 – Q20 | «Quando esce uso un campanello» |  | ciclo2-batch5-O21-O25.md |
 
 ## I32
@@ -456,20 +456,20 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 |---|---|---|---|
 | O23 – Claudia, 86 – Q04 | «Voglio essere consultata, non soltanto avvisata dopo.» |  | ciclo2-batch5-O21-O25.md |
 | O23 – Claudia, 86 – Q23 | «vorrei che non prendesse tutte le decisioni per farmi risparmiare fatica» |  | ciclo2-batch5-O21-O25.md |
-| O23 – Claudia, 86 – Q50 | «Il fatto di avere bisogno di aiuto non annulla le preferenze.» | parzialmente duplicato | ciclo2-batch5-O21-O25.md |
+| O23 – Claudia, 86 – Q50 | «Il fatto di avere bisogno di aiuto non annulla le preferenze.» | non una situazione: requisito, non scenario | ciclo2-batch5-O21-O25.md |
 | O23 – Claudia, 86 – Q09 | «abbiamo discusso finché lo ha spostato di nuovo» |  | ciclo2-batch5-O21-O25.md |
 | O25 – Olimpia, 92 – Q11 | «mi consulta sul menu ma non sempre sugli orari» |  | ciclo2-batch5-O21-O25.md |
 | O25 – Olimpia, 92 – Q04 | «Non voglio essere trattata come un ospite in casa mia.» |  | ciclo2-batch5-O21-O25.md |
 | O25 – Olimpia, 92 – Q23 | «A volte dimentica di dirmi che arriva qualcuno» |  | ciclo2-batch5-O21-O25.md |
 | O22 – Domenico, 75 – Q23 | «A volte insiste perché venda la casa» |  | ciclo2-batch5-O21-O25.md |
-| O21 – Mirella, 82 – Q42 | «scegliere quali avvisi ricevo io e quali mio marito» |  | ciclo2-batch5-O21-O25.md |
+| O21 – Mirella, 82 – Q42 | «scegliere quali avvisi ricevo io e quali mio marito» | risposta su privacy/dispositivi: non definizione di controllo | ciclo2-batch5-O21-O25.md |
 
 ## I38
 
 | Riferimento | Estratto | Qualità | Fonte |
 |---|---|---|---|
 | O24 – Franco, 79 – Q39 | «Vorrei poter interrogare il sistema su perché ha preso una decisione» |  | ciclo2-batch5-O21-O25.md |
-| O24 – Franco, 79 – Q42 | «destinatario, evento, durata e revoca» |  | ciclo2-batch5-O21-O25.md |
+| O24 – Franco, 79 – Q42 | «destinatario, evento, durata e revoca» | specifica di condivisione: definizione parziale | ciclo2-batch5-O21-O25.md |
 | O24 – Franco, 79 – Q29 | «il mercato obbliga a usare cloud proprietari per funzioni banali» |  | ciclo2-batch5-O21-O25.md |
 | O24 – Franco, 79 – Q09 | «non riusciva a capire la differenza tra stanza vuota e persona ferma» |  | ciclo2-batch5-O21-O25.md |
 
@@ -479,7 +479,7 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 |---|---|---|---|
 | O21 – Mirella, 82 – Q48 | «continuare a cucire e a muovermi senza timore» |  | ciclo2-batch5-O21-O25.md |
 | O22 – Domenico, 75 – Q04 | «L’autonomia è potermi occupare dei miei animali.» |  | ciclo2-batch5-O21-O25.md |
-| O22 – Domenico, 75 – Q50 | «essere aiutato negli imprevisti senza perdere le attività che mi piacciono» | parzialmente duplicato | ciclo2-batch5-O21-O25.md |
+| O22 – Domenico, 75 – Q50 | «essere aiutato negli imprevisti senza perdere le attività che mi piacciono» | non una situazione: requisito, non scenario | ciclo2-batch5-O21-O25.md |
 | O25 – Olimpia, 92 – Q04 | «essere utile per qualcosa» |  | ciclo2-batch5-O21-O25.md |
 
 ## I40
@@ -487,5 +487,5 @@ Totale citazioni uniche: 296. Insight/aree: 37.
 | Riferimento | Estratto | Qualità | Fonte |
 |---|---|---|---|
 | O24 – Franco, 79 – Q23 | «Non vorrei che il sistema ne inventasse uno perché abbiamo quasi ottant’anni.» |  | ciclo2-batch5-O21-O25.md |
-| O24 – Franco, 79 – Q50 | «L’età non dice quali funzioni userò.» | parzialmente duplicato | ciclo2-batch5-O21-O25.md |
+| O24 – Franco, 79 – Q50 | «L’età non dice quali funzioni userò.» | non una situazione: requisito, non scenario | ciclo2-batch5-O21-O25.md |
 | O22 – Domenico, 75 – Q23 | «per me significherebbe lasciare anche i cani e le abitudini» |  | ciclo2-batch5-O21-O25.md |

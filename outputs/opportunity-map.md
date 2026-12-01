@@ -42,8 +42,10 @@ Esito: `Valida`, `Valida con gap` (informazione mancante, da esplicitare) o `Sca
 
 | Priorità | Opportunità | Motivo |
 |---|---|---|
-| Alta | OP01, OP02, OP08, OP09 | Confidenza Alta, impatto sul controllo alto, nessuna condivisione con terzi |
-| Media | OP04, OP05, OP06, OP11 | Confidenza Alta/Media; richiedono di sciogliere T1 e T2 con caregiver reali |
+| Alta | OP01, OP02, OP08, OP09 | Nessuna condivisione con terzi, basso costo di errore; confidenza dei bisogni Alta/Media dopo la ri-valutazione (OP01: N06 Alta, N13 Media; OP02: N10 Alta, N09 Media; OP08: N02 Alta, N12 Media; **OP09: N12 e N13 entrambe Media**) |
+| Media | OP04, OP05, OP06, OP11 | Confidenza Alta/Media (N01 Alta, N04 Media, N07 Alta, N08 Media); richiedono di sciogliere T1 e T2 con caregiver reali |
 | Da esplorare | OP07, OP10, OP12, OP13 | Gap aperti o evidenza solo simulata |
+
+Nota (ri-valutazione 2026-12-01): OP09 è l'unica priorità Alta che poggia solo su bisogni di confidenza Media; resta in Alta per costo e reversibilità, ma va confermata dal designer. La provenienza dei dati resta non risolta (B01–B02): tutte le priorità sono provvisorie.
 
 Riuso: OP01, OP02, OP08 e OP09 sono indipendenti dal cliente; OP04–OP05 e le opportunità scartate dipendono dal contesto Independent Living.

@@ -187,6 +187,10 @@ Cycle 2 (real over-70 interviews O01–O15; all `Ipotesi` or `Candidato`, none v
 
 Caregiver set CG-01…CG-25 (DOCX, self-declared simulated) processed in `outputs\ciclo2-batch6-caregiver-CG01-CG25.md`: themes CG-T1…T11 are `Ipotesi – simulato` and give only provisional alignment (e.g. I04, I11, I37 aligned); they are not research evidence.
 
+**Transcript repairs (2026-12-01).** The interviewers' team supplied `transcript-repairs\` (proposed tags only; sources unedited; provenance still unresolved). Counting rules from them: denominator 23 for O03–O25; O01/O02 are protocol P1 (different instrument); Q40/Q43/Q45 and Q18 (O16 = O24) shared blocks count once; Q26 continues Q23; Q50 = Q48 in 9 files; Q54 never evidence; Q42 is an attitude question, not a definition of control (3 usable answers); cite Q17+Q18 as a pair. Details in `transcripts_issues.md` §7 and the re-tagged `outputs\evidence-repository.md`.
+
+**Deliverables (2026-11-27/12-01).** Synthesis files in `outputs\`: evidence-repository, insight-report, needs-map, opportunity-map, research-backlog, research-protocol, personas, user-journey, user-stories. All `Ipotesi`/proto; caregiver parts simulated.
+
 ## 6. User-story backlog
 
 All stories are drafts from simulated material and remain to be validated.

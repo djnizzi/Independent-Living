@@ -115,3 +115,13 @@ Non risolvo le tensioni né attribuisco la preferenza di un attore all'altro. L'
 - Le citazioni non sono verificabili su righe del trascritto (PDF senza numerazione stabile): si cita ID–domanda.
 - Il 100% di corrispondenza tra intestazioni PDF e CSV non discrimina l'origine del testo.
 - Nessun insight va trattato come evidenza su persone reali finché i fornitori non confermano l'origine.
+
+## 6. Riparazioni dei trascritti (2026-12-01)
+
+Le riparazioni ricevute (`transcript-repairs\`) sono etichette, non modifiche: i trascritti sono invariati e la provenienza dei dati **non è risolta** (B01–B02). Effetti su questo report:
+- **Q42 non definisce «controllo»:** solo O01, O02 e in parte O24 rispondono; 22 risposte sono atteggiamenti su privacy e dispositivi. Le affermazioni su come gli over 70 definiscono il controllo poggiano su 3 voci, due delle quali del protocollo P1. Gli insight su telecamere/microfoni (I06) restano validi come atteggiamenti.
+- **Q50 indica una situazione d'uso in circa 4 file su 25** (O01, O02, O03, O08); 9 file hanno Q50 = Q48. Gli scenari (journey, user stories) hanno quindi base ristretta.
+- **Q18:** è un episodio solo in 12 file (da citare in coppia con Q17); in 10 non lo è; O16 e O24 condividono lo stesso testo (terzo blocco condiviso).
+- **Q26** continua Q23 e non va letta come risposta autonoma; **Q54** = Q04+Q48+Q50 in 23/23 file.
+- I denominatori del protocollo P2 sono 23 (O03–O25), non 25. O01/O02 sono un altro strumento (P1).
+- Dove un'etichetta del repository dice «non una situazione», «non un episodio» o «privacy/dispositivi», la citazione resta valida per l'etichetta indicata, non per la domanda originale.

@@ -88,3 +88,22 @@ Done programmatically (PDF header vs CSV row, 10 fields: name, age, age band, au
 ## 6. How the agent handles this meanwhile
 
 Identical answers counted once; Q26/Q50/Q54 not used as independent evidence; Q17+Q18 read together; every citation keeps the original Qxx so the evidence can be re-checked. Confidence of cross-interview counts is flagged "da validare" until the providers answer.
+
+## 7. Interviewers' repairs (received 2026-12-01)
+
+Folder `transcript-repairs\` (README + 10 files). Proposals only: no source PDF or DOCX was edited, so the transcripts are **unchanged**. Repairs are tags (T status, S structure, F interviewer wording); participant text is never rewritten.
+
+**Provenance is not resolved.** The README says so itself: no audio, field notes, scripts or consent forms were available, and `01-S1` is called "the strongest documentary evidence" that the files are templated. The honest status is: *structural defects labelled, repeated blocks demoted to one signal each, provenance question still open with the providers.* B01–B02 in `research-backlog.md` stay open.
+
+New or corrected findings in the repairs (checked against the files' own quotes):
+- S1: denominator is 23 (O03–O25), not 25. The Q40-A masculine ending («bloccato») sits in ten women's answers; deliberately not corrected.
+- S2: Q26 is a continuation of Q23 in 23/23 files, not an answer to its own question.
+- S3: the direction is reversed: Q01 carries the Q02 sentence (8 files: O05, 10, 13, 16, 17, 20, 21, 24).
+- S4: Q50 = Q48 in **9** files (O14 added). S5: Q54 = Q04+Q48+Q50 in 23/23.
+- S6: Q17/Q18 continue each other in 12 files; in 10 files Q18 is not an incident. **New: O16 Q18 = O24 Q18** (third shared block).
+- S7: Q42 defines "control" in only 3 answers (O01, O02, O24 partly); 22 are privacy/device attitudes.
+- S8: Q48 off-topic in 6 files; Q50 names a situation in about 4 of 25 (O01, O02, O03, O08).
+- S9–S11: two protocols (P1 = O01/O02, 32/41 questions; P2 = O03–O25, 24); masculine question wording in 23 files (F patch).
+- C1–C5: coverage labels (CG-23/24/25) need a legend; name collision Mirella (CG-07 / O21); CG-17 anonymity rule (cite themes only).
+
+Consequences applied (2026-12-01): `outputs\evidence-repository.md` Qualità column re-tagged (43 rows) following these tags; caveats added to `insight-report.md`, `needs-map.md`, `user-journey.md`; `research-memory.md` and `Nikolay-workfow.md` updated. S9 row above: the "~20" is superseded, 24 questions in O03–O25.

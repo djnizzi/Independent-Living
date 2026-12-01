@@ -31,3 +31,4 @@ OP-X1 (app attività senza consenso), OP-X2 (telecamere/microfoni sempre attivi)
 - Nessun caregiver reale: la colonna caregiver è una proiezione.
 - Le emozioni non sono misurate: da raccogliere con domande dirette nel prossimo ciclo (`research-protocol.md`).
 - Nessuna fonte per l'ora e la frequenza degli eventi: non si afferma che gli eventi 3, 5 e 6 siano frequenti.
+- Riparazioni dei trascritti (2026-12-01): le situazioni d'uso (Q50) sono dichiarate in ~4 file su 25 e gli episodi (Q18) in 12; i momenti 3, 5 e 6 poggiano su Q17+Q18 in coppia e su O01/O02, più che su un campione ampio. I momenti 1 e 8 (OP09) poggiano su N12, ora Media (ri-valutazione 2026-12-01). Le riparazioni non risolvono la provenienza dei dati.

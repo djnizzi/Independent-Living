@@ -45,3 +45,4 @@ Formato: `Come [persona] voglio [azione] così da [beneficio]`, con criterio di 
 - US29 e US30: va definito come si consulta una persona con ridotta capacità o con un familiare che decide al posto suo.
 - US31 e US35: le soglie (T2) non hanno ancora evidenza da caregiver reali.
 - US34–US37: nessun caregiver reale.
+- Riparazioni dei trascritti (2026-12-01): le storie che citano Q42 come definizione di controllo (US23, US24, US29) poggiano su 3 risposte; quelle che citano Q54 o Q50 duplicato non hanno evidenza autonoma. Ri-valutazione: US25 (OP09) poggia su N12, ora Media (I19=5, I10=3, I28=3 voci). Provenienza dei dati non risolta.
