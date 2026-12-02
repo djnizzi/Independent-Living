@@ -49,9 +49,20 @@ The research evidence and its validation status belong in [research-memory.md](r
 - Controllo coerenza: nessun ID OP/N orfano, nessun mojibake nei file `.md`. `check_citations.py` non applicabile (richiede fonti `ID.md`).
 - CHANGELOG v0.2.0: evidenza compilata con i limiti. `metrics\log.md` resta vuoto: tempi non misurati. Nessun tag (non è un repo git).
 
+## FigJam experiment: handoff vs direct (2026-12-02)
+
+- Designer asked to try both approaches and compare outputs with the team. Same sources (`context.md`, `research-memory.md`, `outputs/*`), same four artifacts (personas, journey, needs map, insight overview), all evidence shown together, no extra simulated/real badges (designer decision); source IDs and source status text were kept.
+- Both were built in the designer's board [Independent Living UX Research](https://www.figma.com/board/idxpXfqtQaTOFO4h7Z1Bmd/Independent-Living-UX-Research), in separate sections. Approach A: Research Ops wrote `outputs/handoff-figjam.md` (about 2 min), then a general-purpose publisher read only that file (section `6:454`, 12600×3400, about 3.5 min, 6 `use_figma` calls). Approach B: Research Ops built directly with the Figma MCP (section `4:2`, 9770×1595, about 3.7 min, about 14 calls).
+- Content comparison: both rendered 6 personas (P01–P04, C04, C05), 8 journey stages, 15 needs, 8 insights. A also has a "pain point" row and tension stickies; B has no pain-point row (not separated in the source) and uses 6 insight themes.
+- Shared limits: shapes, not native FigJam tables; text heights estimated by hand; dense text; cycle-1 simulated personas left out (ID clash with the cycle-2 P01–P04).
+- Rule tension: showing simulated and real material together without badges conflicts with the agent's own marking rule; the agent kept the original textual status only. Decision recorded as the designer's.
+- Not verified: visual quality was not judged by Copilot (screenshots too small); B's Personas section was not re-read after a text fix. A leftover draft file from B ("Independent Living - Approach B (direct)", partial Personas) was not deleted.
+- The new handoff file `outputs/handoff-figjam.md` is not yet committed.
+- Designer's first impression (not a decision): Approach A looked better at first glance; the team will discuss and decide.
+
 ## Current status and next steps
 
-- Decide the handoff/FigJam approach (see 2026-11-27).
+- Team compares the A and B sections in the board and decides the approach.
 - `context.md` was updated at the designer's request (2026-11-24): the PDF is now listed as reviewed and a "Client brief" section records the client, challenge, optional-caregiver constraint, asset, metrics, and designer role. `research-memory.md` was not changed.
 - Run scenarios T1–T3 with the Research Ops Agent and review the results with the designer.
 - Review the context and simulated research memory with the team before treating any hypothesis as validated.
